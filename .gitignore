@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+
+# Logs generados por la víctima (pero conservamos la carpeta)
+logs/*
+!logs/.gitkeep
+
+# Alertas generadas por el detector
+alerts/*.jsonl
+
+# Capturas de tráfico
+respuesta/capturas/*.pcap
