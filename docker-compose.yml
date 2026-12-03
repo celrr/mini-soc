@@ -10,6 +10,19 @@ services:
       lab:
         ipv4_address: 172.28.0.10
 
+  atacante:
+    build: ./atacante
+    container_name: atacante
+    hostname: atacante
+    init: true
+    volumes:
+      - ./atacante/wordlists:/wordlists:ro
+    networks:
+      lab:
+        ipv4_address: 172.28.0.20
+    depends_on:
+      - victima
+
 networks:
   lab:
     internal: true
