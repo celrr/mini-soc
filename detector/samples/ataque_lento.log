@@ -1,0 +1,5 @@
+2026-12-03T10:00:00.000000+00:00 victima sshd[201]: Failed password for soporte from 10.0.0.99 port 40001 ssh2
+2026-12-03T10:01:00.000000+00:00 victima sshd[202]: Failed password for soporte from 10.0.0.99 port 40002 ssh2
+2026-12-03T10:02:30.000000+00:00 victima sshd[203]: Failed password for soporte from 10.0.0.99 port 40003 ssh2
+2026-12-03T10:04:00.000000+00:00 victima sshd[204]: Failed password for soporte from 10.0.0.99 port 40004 ssh2
+2026-12-03T10:05:30.000000+00:00 victima sshd[205]: Failed password for soporte from 10.0.0.99 port 40005 ssh2

@@ -1,0 +1,9 @@
+2026-12-03T11:43:36.426194+00:00 victima sshd[15]: Invalid user admin from 172.28.0.20 port 33870
+2026-12-03T11:43:38.100000+00:00 victima sshd[15]: Failed password for invalid user admin from 172.28.0.20 port 33870 ssh2
+2026-12-03T11:43:39.200000+00:00 victima sshd[15]: Failed password for invalid user admin from 172.28.0.20 port 33870 ssh2
+2026-12-03T11:43:47.969531+00:00 victima sshd[25]: Failed password for root from 172.28.0.20 port 44898 ssh2
+2026-12-03T11:43:48.500000+00:00 victima sshd[25]: Failed password for root from 172.28.0.20 port 44898 ssh2
+2026-12-03T11:44:03.926096+00:00 victima sshd[34]: Failed password for soporte from 172.28.0.20 port 57736 ssh2
+2026-12-03T11:44:06.798099+00:00 victima sshd[34]: Failed password for soporte from 172.28.0.20 port 57736 ssh2
+2026-12-03T11:44:07.362141+00:00 victima sshd[33]: Accepted password for soporte from 172.28.0.20 port 57722 ssh2
+2026-12-03T11:44:09.899031+00:00 victima sshd[35]: Connection closed by authenticating user soporte 172.28.0.20 port 57734 [preauth]
