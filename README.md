@@ -37,7 +37,7 @@ Docker y Docker Compose · Ubuntu · OpenSSH · rsyslog · Hydra · Python · ip
 
 ## 🚧 Estado
 
-- [ ] Fase 1 · Laboratorio en Docker
+- [x] Fase 1 · Laboratorio en Docker
 - [ ] Fase 2 · Detector en Python
 - [ ] Fase 3 · Respuesta y contención
 - [ ] Fase 4 · Informe e IA
