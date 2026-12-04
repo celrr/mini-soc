@@ -16,3 +16,6 @@ respuesta/capturas/*.pcap
 
 # Registro de acciones de contención (lleva usuario e IPs)
 respuesta/acciones.log
+
+# Borradores de la IA (sin revisar): solo se publica el informe revisado en docs/
+ia/borradores/
