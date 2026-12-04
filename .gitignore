@@ -13,3 +13,6 @@ alerts/*.jsonl
 
 # Capturas de tráfico
 respuesta/capturas/*.pcap
+
+# Registro de acciones de contención (lleva usuario e IPs)
+respuesta/acciones.log

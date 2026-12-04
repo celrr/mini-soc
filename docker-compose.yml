@@ -3,6 +3,9 @@ services:
     build: ./victima
     container_name: victima
     hostname: victima
+    # Fase 3: permiso SOLO para gestionar la red (iptables). Nada de privileged.
+    cap_add:
+      - NET_ADMIN
     # SIN "ports:" -> el SSH no se publica en el Mac ni en Internet
     volumes:
       - ./logs:/var/log
